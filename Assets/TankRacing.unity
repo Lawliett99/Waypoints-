@@ -1396,6 +1396,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1437566746705059459}
+  - component: {fileID: 1437566746705059460}
   m_Layer: 0
   m_Name: BlueTank
   m_TagString: Untagged
@@ -1828,6 +1829,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9048989675280529225}
+  - component: {fileID: 9048989675280529226}
   m_Layer: 0
   m_Name: RedTank
   m_TagString: Untagged
@@ -2177,6 +2179,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7871142010654116010}
+  - component: {fileID: 7871142010654116011}
   m_Layer: 0
   m_Name: YellowTank
   m_TagString: Untagged
@@ -2527,6 +2530,7 @@ MonoBehaviour:
   - {fileID: 205336532}
   - {fileID: 67323656}
   speed: 10
+  rotSpeed: 5
 --- !u!4 &7871142010654116010
 Transform:
   m_ObjectHideFlags: 0
@@ -2720,3 +2724,72 @@ SceneRoots:
   - {fileID: 7863693248642204184}
   - {fileID: 705507995}
   - {fileID: 92947582}
+--- !u!114 &1437566746705059460
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2713447972708953232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f8338bfff82604b92e092d3f19d258, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FollowWP
+  waypoints:
+  - {fileID: 224012598}
+  - {fileID: 1862926021}
+  - {fileID: 2049111934}
+  - {fileID: 520356090}
+  - {fileID: 27350198}
+  - {fileID: 1899794502}
+  - {fileID: 205336532}
+  - {fileID: 67323656}
+  speed: 10
+  rotSpeed: 10
+--- !u!114 &9048989675280529226
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5462622198115272026}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f8338bfff82604b92e092d3f19d258, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FollowWP
+  waypoints:
+  - {fileID: 224012598}
+  - {fileID: 1862926021}
+  - {fileID: 2049111934}
+  - {fileID: 520356090}
+  - {fileID: 27350198}
+  - {fileID: 1899794502}
+  - {fileID: 205336532}
+  - {fileID: 67323656}
+  speed: 10
+  rotSpeed: 10
+--- !u!114 &7871142010654116011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6584456359551941305}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f8338bfff82604b92e092d3f19d258, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FollowWP
+  waypoints:
+  - {fileID: 224012598}
+  - {fileID: 1862926021}
+  - {fileID: 2049111934}
+  - {fileID: 520356090}
+  - {fileID: 27350198}
+  - {fileID: 1899794502}
+  - {fileID: 205336532}
+  - {fileID: 67323656}
+  speed: 10
+  rotSpeed: 10
