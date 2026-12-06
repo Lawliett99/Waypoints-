@@ -824,8 +824,55 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fafb72084d3ed8c4cb722dc8b8d94e07, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  waypoints: []
-  links: []
+  waypoints:
+  - {fileID: 1672012536}
+  - {fileID: 1414960457}
+  - {fileID: 500608993}
+  - {fileID: 523797125}
+  - {fileID: 2144368527}
+  - {fileID: 1667147968}
+  - {fileID: 533473695}
+  - {fileID: 872021116}
+  - {fileID: 646663336}
+  - {fileID: 1529018610}
+  - {fileID: 2029888352}
+  links:
+  - node1: {fileID: 500608993}
+    node2: {fileID: 1672012536}
+    dir: 1
+  - node1: {fileID: 500608993}
+    node2: {fileID: 523797125}
+    dir: 1
+  - node1: {fileID: 500608993}
+    node2: {fileID: 872021116}
+    dir: 1
+  - node1: {fileID: 500608993}
+    node2: {fileID: 1529018610}
+    dir: 1
+  - node1: {fileID: 523797125}
+    node2: {fileID: 1667147968}
+    dir: 1
+  - node1: {fileID: 1667147968}
+    node2: {fileID: 872021116}
+    dir: 1
+  - node1: {fileID: 1667147968}
+    node2: {fileID: 533473695}
+    dir: 1
+  - node1: {fileID: 533473695}
+    node2: {fileID: 2144368527}
+    dir: 1
+  - node1: {fileID: 872021116}
+    node2: {fileID: 646663336}
+    dir: 1
+  - node1: {fileID: 646663336}
+    node2: {fileID: 1414960457}
+    dir: 1
+  - node1: {fileID: 1414960457}
+    node2: {fileID: 2029888352}
+    dir: 1
+  - node1: {fileID: 2029888352}
+    node2: {fileID: 1529018610}
+    dir: 1
 --- !u!4 &1353472227
 Transform:
   m_ObjectHideFlags: 0
@@ -1229,15 +1276,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c58838a1d6c17484393fa08cdb7f059d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -28.52
+      value: -37.06575
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c58838a1d6c17484393fa08cdb7f059d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.026168415
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c58838a1d6c17484393fa08cdb7f059d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 3.686157
+      value: -25.991684
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c58838a1d6c17484393fa08cdb7f059d, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1258,7 +1305,11 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 100000, guid: c58838a1d6c17484393fa08cdb7f059d,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1761980786}
   m_SourcePrefab: {fileID: 100100000, guid: c58838a1d6c17484393fa08cdb7f059d, type: 3}
 --- !u!1 &1761980784 stripped
 GameObject:
@@ -1266,6 +1317,19 @@ GameObject:
     type: 3}
   m_PrefabInstance: {fileID: 1761980783}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1761980786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1761980784}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94080e8cd54a7704eb45ecfd55362845, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  wpManager: {fileID: 1353472225}
 --- !u!1001 &2029888350
 PrefabInstance:
   m_ObjectHideFlags: 0
